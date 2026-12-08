@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YI-HSUAN WANG｜個人網站</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+          min-height: 100vh;
+          margin: 0;
+          display: flex;
+          flex-direction: column;
+          background: linear-gradient(135deg, #e8f0f4 0%, #d9e4ea 55%, #cbdbe3 100%);
+          color: #263d4b;
+          font-family: "Segoe UI", "Noto Sans TC", sans-serif;
+        }
+        .top-bar {
+          width: 100%;
+          min-height: 64px;
+          display: flex;
+          align-items: center;
+          padding: .9rem clamp(1.2rem, 5vw, 4.5rem);
+          background: #2c5771;
+          color: #fff;
+          box-shadow: 0 3px 12px rgba(25,54,72,.14);
+        }
+        .brand {
+          font-size: 1.05rem;
+          font-weight: 700;
+          letter-spacing: .16em;
+        }
+        main {
+          width: 100%;
+          flex: 1;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          padding: 4rem 1.25rem;
+        }
+        .intro {
+          width: min(100%, 900px);
+          text-align: center;
+          padding: clamp(2rem, 5vw, 4rem) 1.5rem;
+        }
+
+        .eyebrow {
+          color: #55788d;
+          font-size: .95rem;
+          font-weight: 700;
+          letter-spacing: .18em;
+          margin-bottom: 1rem;
+        }
+        h1 {
+          color: #234d67;
+          font-size: clamp(2.1rem, 5vw, 3.25rem);
+          font-weight: 800;
+          letter-spacing: .08em;
+          margin-bottom: .8rem;
+        }
+        .school {
+          color: #496879;
+          font-size: clamp(1rem, 2.5vw, 1.25rem);
+          letter-spacing: .06em;
+          margin-bottom: 1.5rem;
+        }
+        .subtitle {
+          color: #536b79;
+          font-size: 1.08rem;
+          margin-bottom: 2.3rem;
+        }
+        
+        .button-grid {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 1rem;
+          max-width: 700px;
+          margin: 0 auto;
+        }
+.btn-custom {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 280px;
+    padding: .9rem 1.5rem;
+    background: rgba(255,255,255,.92);
+    color: #2c5771;
+    border: 2px solid #6f91a4;
+    border-radius: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 5px 14px rgba(44,87,113,.08);
+    transition: transform .2s ease, background-color .2s ease, box-shadow .2s ease;
+}
+        .btn-custom:hover {
+          background: #fff;
+          color: #1e435b;
+          transform: translateY(-3px);
+          box-shadow: 0 9px 20px rgba(44,87,113,.16);
+          border-color: #2c5771;
+        }
+        footer {
+          width: 100%;
+          margin-top: auto;
+          padding: 1.1rem 1rem;
+          background: #2c5771;
+          color: #fff;
+          text-align: center;
+          font-size: .92rem;
+          letter-spacing: .04em;
+        }
+        footer p {
+          margin: 0;
+        }
+        @media (max-width: 520px) {
+            main {
+              padding: 2.5rem 1rem;
+            }
+            .button-grid {
+              flex-direction: column;
+              align-items: stretch;
+            }
+            .btn-custom {
+              width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="top-bar">
+        <div class="brand">YI-HSUAN WANG</div>
+    </header>
+    <main>
+        <section class="intro">
+            <div class="eyebrow">
+                YI-HSUAN WANG
+            </div>
+            <h1>王奕媗</h1>
+            <p class="school">
+                國立聯合大學　資訊管理學系｜四年級
+            </p>
+            <p class="subtitle">
+                以下是關於我的介紹，歡迎點選下方認識我 👇
+            </p>
+            <nav class="button-grid" aria-label="個人網站導覽">
+                <a href="me.html" class="btn-custom">
+                    關於我
+                </a>
+                <a href="experience.html" class="btn-custom">
+                    技能・經驗・作品
+                </a>
+                <a href="ANH.html" class="btn-custom">
+                    證照
+                </a>
+                <a href="picture.html" class="btn-custom">
+                    活動照片
+                </a>
+                <a href="class.html" class="btn-custom">
+                    課程成果
+                </a>
+                
+            </nav>
+        </section>
+    </main>
+    <footer>
+        <p>
+            國立聯合大學　資訊管理學系｜四年級　王奕媗
+        </p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>活動與照片</title>
+  <style>
+    body {
+      background-color: #D9E4EA;
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 2rem;
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      color: #2C5771;
+      border-bottom: 3px solid #2C5771;
+      padding-bottom: 0.5rem;
+      text-align: center;
+    }
+
+    h2 {
+      color: #2C5771;
+      margin-top: 2rem;
+      text-align: center;
+    }
+
+    .photo-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-top: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .photo-row img {
+      width: 48%;
+      height: 200px; /* 固定高度裁切上下 */
+      object-fit: cover; /* 保留中間內容，裁掉上下 */
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    a {
+      background-color: #A8BFCC;
+      color: #000;
+      border: 2px solid #000;
+      border-radius: 25px;
+      padding: 0.5rem 1.5rem;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    a:hover {
+      background-color: #91acbb;
+    }
+
+    .section {
+      text-align: center;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>活動與照片</h1>
+
+    <div class="groupA">
+      <h2>偏鄉課輔</h2>
+      <div class="photo-row">
+        <img src="images/課輔1.jpg" alt="課輔1" />
+        <img src="images/課輔2.jpg" alt="課輔2" />
+      </div>
+    </div>
+
+    <div class="groupB">
+      <h2>分享日常（家裡的狗）</h2>
+      <div class="photo-row">
+        <img src="images/我家狗狗1.jpg" alt="狗狗1" />
+        <img src="images/我家狗狗2.jpg" alt="狗狗2" /> 
+      </div>
+    </div>
+
+        <div class="groupC">
+      <h2>分享日常（美食）</h2>
+      <div class="photo-row">
+        <img src="images/美食1.jpg" alt="美食1" />
+        <img src="images/美食2.jpg" alt="美食2" /> 
+        <img src="images/美食3.jpg" alt="美食3" />
+        <img src="images/美食4.jpg" alt="美食4" /> 
+      </div>
+    </div>
+
+    <div class="section">
+      <a href="index.html">回上一頁</a>
+    </div>
+  </div>
+</body>
+</html>
